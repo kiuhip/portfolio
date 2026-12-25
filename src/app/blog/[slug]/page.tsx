@@ -120,6 +120,9 @@ export default async function Blog({ params }: { params: Promise<{ slug: string 
               </Text>
             </Row>
           </Row>
+          <Column as="article" maxWidth="s">
+            <CustomMDX source={post.content} />
+          </Column>
           {post.metadata.image && (
             <Media
               src={post.metadata.image}
@@ -132,9 +135,6 @@ export default async function Blog({ params }: { params: Promise<{ slug: string 
               marginBottom="8"
             />
           )}
-          <Column as="article" maxWidth="s">
-            <CustomMDX source={post.content} />
-          </Column>
           
           <ShareSection 
             title={post.metadata.title} 

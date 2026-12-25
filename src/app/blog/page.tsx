@@ -72,6 +72,11 @@ export default function Blog() {
               {post.metadata.title}
             </Heading>
 
+            {/* Post Content */}
+            <Column as="article" fillWidth style={{ lineHeight: '1.6' }} gap="12">
+              <CustomMDX source={post.content} />
+            </Column>
+
             {/* Post Image */}
             {post.metadata.image && (
               <Media
@@ -83,11 +88,6 @@ export default function Blog() {
                 marginTop="4"
               />
             )}
-
-            {/* Post Content */}
-            <Column as="article" fillWidth style={{ lineHeight: '1.6' }} gap="12">
-              <CustomMDX source={post.content} />
-            </Column>
           </Column>
         ))}
       </Column>
