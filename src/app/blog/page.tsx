@@ -77,7 +77,6 @@ export default function Blog() {
               <Media
                 src={post.metadata.image}
                 alt={post.metadata.title}
-                aspectRatio="16/9"
                 sizes="(min-width: 768px) 100vw, 768px"
                 border="neutral-alpha-weak"
                 radius="m"
