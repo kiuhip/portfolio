@@ -76,18 +76,6 @@ export default function Blog() {
             <Column as="article" fillWidth style={{ lineHeight: '1.6' }} gap="12">
               <CustomMDX source={post.content} />
             </Column>
-
-            {/* Post Image */}
-            {post.metadata.image && (
-              <Media
-                src={post.metadata.image}
-                alt={post.metadata.title}
-                sizes="(min-width: 768px) 100vw, 768px"
-                border="neutral-alpha-weak"
-                radius="m"
-                marginTop="4"
-              />
-            )}
           </Column>
         ))}
       </Column>
