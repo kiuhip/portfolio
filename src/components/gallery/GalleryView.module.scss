@@ -1,0 +1,31 @@
+@use "../breakpoints.scss" as breakpoints;
+
+.grid {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--static-space-8);
+    width: 100%;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 0;
+    min-width: 0;
+    gap: var(--static-space-8);
+}
+
+@media (max-width: breakpoints.$s) {
+    .grid {
+        flex-direction: column;
+    }
+
+    // Lets the photos of both columns interleave by their inline `order`.
+    .column {
+        display: contents;
+    }
+
+    .item {
+        width: 100%;
+    }
+}
