@@ -15,6 +15,7 @@ export default function GalleryView() {
           radius="m"
           src={image.src}
           alt={image.alt}
+          aspectRatio={image.orientation}
         />
       ))}
     </MasonryGrid>
