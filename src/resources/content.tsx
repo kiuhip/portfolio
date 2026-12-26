@@ -252,7 +252,6 @@ const gallery: Gallery = {
     { src: "/images/gallery/d9748c989cc91f9746d835.jpg", alt: "d9748c989cc91f9746d835.jpg", orientation: "1440 / 2560" },
     { src: "/images/gallery/2a327ddd6d8ceed2b79d34.jpg", alt: "2a327ddd6d8ceed2b79d34.jpg", orientation: "1440 / 2560" },
     { src: "/images/gallery/dfcc80209071132f4a6033.jpg", alt: "dfcc80209071132f4a6033.jpg", orientation: "1152 / 2048" },
-    { src: "/images/gallery/3ef16c1e7c4fff11a65e32.jpg", alt: "3ef16c1e7c4fff11a65e32.jpg", orientation: "1920 / 2560" },
     { src: "/images/gallery/3ff2cb07db565808014731.jpg", alt: "3ff2cb07db565808014731.jpg", orientation: "1536 / 2048" },
     { src: "/images/gallery/3a91607e702ff371aa3e30.jpg", alt: "3a91607e702ff371aa3e30.jpg", orientation: "1536 / 2048" },
     { src: "/images/gallery/a29c5e694e38cd66942929.jpg", alt: "a29c5e694e38cd66942929.jpg", orientation: "1184 / 1776" },
